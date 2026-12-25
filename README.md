@@ -175,9 +175,10 @@ Located in `ai.py`:
 
 ---
 
-## 🎯 Interview & College Presentation Talking Points
+
 
 When presenting this project to evaluators or interviewers, emphasize:
+
 1. **Separation of Concerns (Modular Architecture)**:
    - `app.py` focuses purely on user presentation and Streamlit lifecycle.
    - `ai.py` encapsulates AI SDK calls, prompt engineering, and API error resilience.
